@@ -34,7 +34,7 @@
 {
   "name": "Gautham V Krishna",
   "pronouns": "He/Him",
-  "role": "Developer",
+  "role": "Software Developer",
   "focus": "Front-End & AI/ML Foundations",
   "education": "MCA (Generative AI)",
   "currently_learning": "Machine Learning, Deep Learning, System Designg"
