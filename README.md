@@ -61,7 +61,7 @@
 <div align="center">
   <br>
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?Gauthamkrishna121&theme=github-dark&area=true&hide_border=true&theme=github-dark&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?Gauthamkrishna121&theme=github-dark&area=true&hide_border=true&theme=github-dark&area=true&hide_border=true)]
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Gauthamkrishna121&color=1f6feb&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
